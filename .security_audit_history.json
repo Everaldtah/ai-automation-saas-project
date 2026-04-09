@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-04-09T12:01:06.661198",
+    "issues_found": 3,
+    "fixes_generated": 3,
+    "issues": [
+      {
+        "file": "backend/app/services/email_service.py",
+        "line": 216,
+        "type": "catch_all_except",
+        "severity": "MEDIUM",
+        "fix": "Catch specific exceptions"
+      },
+      {
+        "file": "backend/app/services/email_service.py",
+        "line": 264,
+        "type": "catch_all_except",
+        "severity": "MEDIUM",
+        "fix": "Catch specific exceptions"
+      },
+      {
+        "file": "backend/app/services/email_service.py",
+        "line": 277,
+        "type": "catch_all_except",
+        "severity": "MEDIUM",
+        "fix": "Catch specific exceptions"
+      }
+    ]
+  }
+]
