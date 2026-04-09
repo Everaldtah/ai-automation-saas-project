@@ -213,7 +213,7 @@ class EmailService:
             if isinstance(part, bytes):
                 try:
                     decoded_string += part.decode(charset or "utf-8", errors="replace")
-                except:
+except Exception:
                     decoded_string += part.decode("utf-8", errors="replace")
             else:
                 decoded_string += part
@@ -261,7 +261,7 @@ class EmailService:
                                 text = decoded_body
                             elif content_type == "text/html":
                                 html = decoded_body
-                    except:
+except Exception:
                         pass
         else:
             try:
@@ -274,7 +274,7 @@ class EmailService:
                         text = decoded_body
                     elif msg.get_content_type() == "text/html":
                         html = decoded_body
-            except:
+except Exception:
                 pass
         
         return text, html
